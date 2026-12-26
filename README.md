@@ -41,5 +41,5 @@ Worked on Arduino-based obstacle detection, automated movement, and sensor integ
 ## Connect With Me
 
 - **Email:** hemanthofficial2027@gmail.com
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_HANDLE](https://www.linkedin.com/in/hemanth-t-28b1b8456/)
-- **GitHub:** [github.com/YOUR_GITHUB_USERNAME](https://github.com/officialhemanth02)
+- **LinkedIn:** https://www.linkedin.com/in/hemanth-t-28b1b8456/
+- **GitHub:** https://github.com/officialhemanth02
