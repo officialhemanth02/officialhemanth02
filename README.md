@@ -20,17 +20,14 @@ Final-year CSE student at Siddharth Institute of Engineering and Technology with
 ### AERO ROVER — AI-Powered Rover-Drone Hybrid
 Developed a rover-drone hybrid system designed for surveillance and emergency response, combining drone-based monitoring with a ground rover for obstacle detection, GPS navigation, and camera-based monitoring.
 - **Tech:** Python, Raspberry Pi, Arduino, OpenCV, GPS, Ultrasonic Sensors
-- **Link:** [View Repository](https://github.com/YOUR_GITHUB_USERNAME/aero-rover)
 
 ### AI-Powered Smart Surveillance System
 Built a smart surveillance prototype using a Raspberry Pi and camera module with computer vision techniques for real-time person detection and automated monitoring.
 - **Tech:** Python, Raspberry Pi, OpenCV, Raspberry Pi Camera
-- **Link:** [View Repository](https://github.com/YOUR_GITHUB_USERNAME/ai-smart-surveillance)
 
 ### Autonomous Robotics & IoT Prototypes (IBM Internship)
 Worked on Arduino-based obstacle detection, automated movement, and sensor integration prototypes to collect and process real-time IoT data.
 - **Tech:** C, Arduino, IoT Sensors, Embedded Systems
-- **Link:** [View Repository](https://github.com/YOUR_GITHUB_USERNAME/ibm-iot-robotics)
 
 ---
 
